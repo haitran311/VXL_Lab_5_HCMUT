@@ -1,0 +1,2 @@
+uart_communication.c:17:17:format_adc_packet	48	static
+uart_communication.c:45:6:uart_communication_fsm	8	static
